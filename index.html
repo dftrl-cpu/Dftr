@@ -5,90 +5,54 @@
     <meta name="robots" content="noindex, nofollow">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#000000">
     <title>2026</title>
     <style>
         * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-            background: #f0f2f5; margin: 0; padding: 0;
+            background: #000; color: #fff; margin: 0; padding: 0;
         }
         .header-sticky {
-            position: sticky; top: 0; background: #ffffff;
-            padding: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); z-index: 1000;
+            position: sticky; top: 0; background: #000;
+            padding: 10px; border-bottom: 1px solid #333; z-index: 1000;
         }
         .box { max-width: 600px; margin: auto; padding: 0 8px; }
         .top-info {
             display: flex; justify-content: space-between; align-items: center;
-            font-size: 11px; color: #7f8c8d; margin-bottom: 2px;
+            font-size: 11px; color: #999; margin-bottom: 2px;
             font-weight: bold; padding: 0 5px; text-transform: uppercase;
         }
-
-        /* Kapalı kartlar yan yana dizilir, açılan kart tüm satırı kaplar */
-        #results {
-            margin-top: 10px; padding-bottom: 50px;
-            display: grid;
-            grid-template-columns: repeat(6, minmax(0, 1fr));
-            gap: 6px;
-            align-items: start;
-        }
+        #results { margin-top: 10px; padding-bottom: 50px; }
         .card {
-            background: white; border-radius: 10px;
-            overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-            border-left: 3px solid var(--c, #3498db);
+            background: #000; margin-bottom: 0;
+            border-bottom: 1px solid #333;
         }
-        .card[open] { grid-column: 1 / -1; }
-
-        /* Başlığın ilk rakamına göre renk; tireli kodlar (12-12) ayrı renk */
-        .c0 { --c: #7f8c8d; }
-        .c1 { --c: #3498db; }
-        .c2 { --c: #27ae60; }
-        .c3 { --c: #e67e22; }
-        .c4 { --c: #5c6bc0; }
-        .c5 { --c: #e74c3c; }
-        .c6 { --c: #16a085; }
-        .c7 { --c: #c9a000; }
-        .c8 { --c: #34495e; }
-        .c9 { --c: #8d6e63; }
-        .c-dash { --c: #e91e63; }
-        .c-x { --c: #95a5a6; }
-
         .card-header {
-            list-style: none; cursor: pointer;
-            display: flex; justify-content: center; align-items: center;
-            padding: 12px 2px; background: #fff;
+            list-style: none;
+            padding: 14px 5px; cursor: pointer; display: flex;
+            justify-content: space-between; align-items: center;
+            background: #000;
         }
         .card-header::-webkit-details-marker { display: none; }
-        .card-header:active { background: #f9f9f9; }
-        .card[open] .card-header {
-            justify-content: space-between; padding: 14px 15px;
-        }
-
+        .card-header:active { background: #111; }
         .card-header h3 {
-            margin: 0; font-size: 0.85rem; color: #2c3e50;
+            margin: 0; font-size: 1rem; color: #fff;
             text-transform: uppercase; font-weight: 600;
         }
-        .code { font-weight: 700; white-space: nowrap; color: var(--c, #2c3e50); }
-        .rest { display: none; }
-        .card[open] .card-header h3 { font-size: 1rem; }
-        .card[open] .rest { display: inline; margin-left: 8px; }
-
-        .arrow { display: none; font-size: 12px; color: #bdc3c7; }
-        .card[open] .arrow { display: block; transform: rotate(180deg); }
-
-        .card-content {
-            padding: 5px 15px 15px 15px;
-            border-top: 1px solid #f1f1f1;
-        }
+        .arrow { font-size: 12px; color: #777; transition: transform 0.2s; }
+        .card[open] .arrow { transform: rotate(180deg); }
+        .card-content { padding: 0 5px 15px 5px; }
         .item {
             font-size: 14px; padding: 6px 0;
-            line-height: 1.4; color: #333;
+            line-height: 1.4; color: #fff;
         }
         .note {
-            margin-top: 8px; font-size: 12px; color: #555;
-            font-style: italic; background: #fffde7;
+            margin-top: 8px; font-size: 12px; color: #ccc;
+            font-style: italic; background: #111;
             padding: 8px 10px; border-radius: 6px;
             overflow-wrap: anywhere;
-            border-left: 3px solid #ffd54f;
+            border-left: 3px solid #fff;
             white-space: pre-wrap; text-align: left; line-height: 1.4;
         }
     </style>
@@ -97,7 +61,7 @@
     <div class="header-sticky">
         <div class="box">
             <div class="top-info">
-                <span>Güncel: 29.11.2026 - Toplam: 2355</span>
+                <span>Güncel: 11.12.2026 - Toplam: 2377</span>
             </div>
         </div>
     </div>
@@ -105,9 +69,9 @@
     <div class="box">
         <div id="results">
             
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">003</span><span class="rest">İleri</span></h3>
+                <h3>003 İleri</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -129,9 +93,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">006</span><span class="rest">İleri</span></h3>
+                <h3>006 İleri</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -152,9 +116,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">012</span><span class="rest">İncesu</span></h3>
+                <h3>012 İncesu</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -171,14 +135,15 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">022</span><span class="rest">Doğuş</span></h3>
+                <h3>022 Doğuş</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
                 <div class="item">• Bağlayan 25 991953</div>
 <div class="item">• Bağlayan 27 1111</div>
+<div class="item">• Bağlayan 28 0628</div>
 <div class="item">• Bağlayan 30 99-3030</div>
 <div class="item">• Bahar 3 9753</div>
 <div class="item">• Başçavuş 92 1234</div>
@@ -190,9 +155,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">029</span><span class="rest">Ertuğrulgazi</span></h3>
+                <h3>029 Ertuğrulgazi</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -206,9 +171,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">042</span><span class="rest">Çamlıtepe</span></h3>
+                <h3>042 Çamlıtepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -223,9 +188,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">045</span><span class="rest">Kızılay</span></h3>
+                <h3>045 Kızılay </h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -234,9 +199,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">046</span><span class="rest">Kavaklıdere</span></h3>
+                <h3>046 Kavaklıdere</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -258,9 +223,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">047</span><span class="rest">Barbaros</span></h3>
+                <h3>047 Barbaros</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -274,9 +239,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">048</span><span class="rest">Seyranbağları</span></h3>
+                <h3>048 Seyranbağları</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -303,9 +268,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">051</span><span class="rest">Doğuş</span></h3>
+                <h3>051 Doğuş</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -330,9 +295,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">059</span><span class="rest">Remzi Oğuz</span></h3>
+                <h3>059 Remzi Oğuz</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -361,9 +326,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">064</span><span class="rest">Esatoğlu</span></h3>
+                <h3>064 Esatoğlu</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -381,9 +346,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">069</span><span class="rest"></span></h3>
+                <h3>069</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -397,9 +362,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">073</span><span class="rest">Çankaya</span></h3>
+                <h3>073 Çankaya</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -429,9 +394,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">074</span><span class="rest">gop</span></h3>
+                <h3>074 gop</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -445,9 +410,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-02</span><span class="rest">Erzurum</span></h3>
+                <h3>08-02 Erzurum</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -471,9 +436,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-06</span><span class="rest">demirlibahçe</span></h3>
+                <h3>08-06 demirlibahçe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -485,9 +450,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-07</span><span class="rest">Demirlibahçe</span></h3>
+                <h3>08-07 Demirlibahçe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -507,9 +472,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-08</span><span class="rest">Demirlibahçe</span></h3>
+                <h3>08-08 Demirlibahçe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -529,9 +494,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-11</span><span class="rest">Şafaktepe</span></h3>
+                <h3>08-11 Şafaktepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -543,9 +508,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-12</span><span class="rest">Demirlibahçe</span></h3>
+                <h3>08-12 Demirlibahçe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -567,9 +532,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-14</span><span class="rest">Demirlibahçe</span></h3>
+                <h3>08-14 Demirlibahçe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -584,9 +549,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-15</span><span class="rest">Şafaktepe</span></h3>
+                <h3>08-15 Şafaktepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -604,9 +569,9 @@
             </div>
         </details>
     
-        <details class="card c-dash">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">08-16</span><span class="rest">Demirlibahçe</span></h3>
+                <h3>08-16 Demirlibahçe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -628,9 +593,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">080</span><span class="rest">Göktürk</span></h3>
+                <h3>080 Göktürk</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -659,9 +624,9 @@
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">093</span><span class="rest">Ayrancı</span></h3>
+                <h3>093 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -696,9 +661,9 @@ Hoşdere 78 05448619197 Bina yönetici kapı açmak icin </div>
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">094</span><span class="rest">Ayrancı</span></h3>
+                <h3>094 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -724,9 +689,9 @@ Hoşdere 78 05448619197 Bina yönetici kapı açmak icin </div>
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">095</span><span class="rest">Güvenevler</span></h3>
+                <h3>095 Güvenevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -765,9 +730,9 @@ Hoşdere 78 05448619197 Bina yönetici kapı açmak icin </div>
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">096</span><span class="rest">Ayrancı</span></h3>
+                <h3>096 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -790,9 +755,9 @@ Hoşdere 78 05448619197 Bina yönetici kapı açmak icin </div>
             </div>
         </details>
     
-        <details class="card c0">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">097</span><span class="rest">Kocatepe</span></h3>
+                <h3>097 Kocatepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -823,9 +788,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">105</span><span class="rest">Sağlık</span></h3>
+                <h3>105 Sağlık</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -841,9 +806,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">106</span><span class="rest">Seyranbağları</span></h3>
+                <h3>106 Seyranbağları</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -869,9 +834,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">111</span><span class="rest">Ayrancı</span></h3>
+                <h3>111 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -883,6 +848,7 @@ Meşrutiyet 40/1 anahtar içinde</div>
 <div class="item">• Gökdere 13 7660</div>
 <div class="item">• Gökdere 14 7863</div>
 <div class="item">• Ömür 2 2323</div>
+<div class="item">• Ş.P. Mustafa 1 7376</div>
 <div class="item">• Tezel 3 2425</div>
 <div class="item">• Tezel 8 1111</div>
 <div class="item">• Tezel 9 7777</div>
@@ -891,9 +857,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">112</span><span class="rest">Yıldızevler</span></h3>
+                <h3>112 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -918,9 +884,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">113</span><span class="rest">Güzeltepe</span></h3>
+                <h3>113 Güzeltepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -946,9 +912,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">114</span><span class="rest">Yıldızevler</span></h3>
+                <h3>114 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -976,9 +942,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">116</span><span class="rest">Ertuğrulgazi</span></h3>
+                <h3>116 Ertuğrulgazi</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1000,9 +966,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">117</span><span class="rest">Çamlıtepe</span></h3>
+                <h3>117 Çamlıtepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1023,9 +989,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">118</span><span class="rest">Topraklık</span></h3>
+                <h3>118 Topraklık</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1041,9 +1007,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">122</span><span class="rest">Aziziye</span></h3>
+                <h3>122 Aziziye</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1077,9 +1043,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">124</span><span class="rest">Güvenevler</span></h3>
+                <h3>124 Güvenevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1107,9 +1073,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">127</span><span class="rest">Ayrancı</span></h3>
+                <h3>127 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1151,9 +1117,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">128</span><span class="rest">Ayrancı</span></h3>
+                <h3>128 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1177,9 +1143,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">129</span><span class="rest">Yıldızevler</span></h3>
+                <h3>129 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1192,9 +1158,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">130</span><span class="rest">Yıldızevler</span></h3>
+                <h3>130 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1217,9 +1183,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">132</span><span class="rest">Güzeltepe</span></h3>
+                <h3>132 Güzeltepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1244,9 +1210,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">134</span><span class="rest">Eti</span></h3>
+                <h3>134 Eti</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1264,9 +1230,9 @@ Meşrutiyet 40/1 anahtar içinde</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">138</span><span class="rest">Remzi Oğuz</span></h3>
+                <h3>138 Remzi Oğuz</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1284,9 +1250,9 @@ Tunus 69 görevli 05424026432</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">143</span><span class="rest">Güzeltepe</span></h3>
+                <h3>143 Güzeltepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1329,9 +1295,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">145</span><span class="rest">Muhsin Ertuğrul</span></h3>
+                <h3>145 Muhsin Ertuğrul</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1355,9 +1321,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">146</span><span class="rest">Muhsin Ertuğrul</span></h3>
+                <h3>146 Muhsin Ertuğrul</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1384,9 +1350,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">147</span><span class="rest">100.Yıl</span></h3>
+                <h3>147 100.Yıl</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1419,9 +1385,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">148</span><span class="rest">100.Yıl</span></h3>
+                <h3>148 100.Yıl</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1434,9 +1400,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">150</span><span class="rest">Güvenevler</span></h3>
+                <h3>150 Güvenevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1467,9 +1433,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">157</span><span class="rest">Küçükesat</span></h3>
+                <h3>157 Küçükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1478,13 +1444,14 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
 <div class="item">• Bağlayan  8 1111</div>
 <div class="item">• Bardacık 79 1234</div>
 <div class="item">• Bardacık 81 0000</div>
+<div class="item">• Bardacık 98 99-1919</div>
 
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">159</span><span class="rest">Küçükesat</span></h3>
+                <h3>159 Küçükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1498,9 +1465,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">162</span><span class="rest">Yıldızevler</span></h3>
+                <h3>162 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1531,9 +1498,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">163</span><span class="rest">Güvenevler</span></h3>
+                <h3>163 Güvenevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1566,9 +1533,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">169</span><span class="rest">Fakülteler</span></h3>
+                <h3>169 Fakülteler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1590,9 +1557,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">170</span><span class="rest">mimar sinan</span></h3>
+                <h3>170 mimar sinan</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1602,6 +1569,7 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
 <div class="item">• 115cd 22 *2######</div>
 <div class="item">• 115cd 28 12345#</div>
 <div class="item">• 115cd 34 5566</div>
+<div class="item">• 127cd 40 1478</div>
 <div class="item">• 132sk 8 1938</div>
 <div class="item">• 132sk 10 #0606*</div>
 <div class="item">• 139cd 5 1453</div>
@@ -1626,9 +1594,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">178</span><span class="rest">İncesu</span></h3>
+                <h3>178 İncesu</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1644,9 +1612,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">179</span><span class="rest">Korkutreis</span></h3>
+                <h3>179 Korkutreis</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1661,9 +1629,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">180</span><span class="rest">kızılay</span></h3>
+                <h3>180 kızılay</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1675,9 +1643,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">182</span><span class="rest">Kavaklıdere</span></h3>
+                <h3>182 Kavaklıdere</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1702,9 +1670,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">183</span><span class="rest">Kavaklıdere</span></h3>
+                <h3>183 Kavaklıdere</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1733,9 +1701,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">185</span><span class="rest">Umut</span></h3>
+                <h3>185 Umut</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1748,9 +1716,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">186</span><span class="rest">Murat</span></h3>
+                <h3>186 Murat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1766,9 +1734,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">189</span><span class="rest">Ayrancı</span></h3>
+                <h3>189 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1777,6 +1745,7 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
 <div class="item">• Güleryüz 5 1991</div>
 <div class="item">• Güleryüz 14 1234</div>
 <div class="item">• Güleryüz 19 1234</div>
+<div class="item">• Ş.P.Mustafa 31 1907</div>
 <div class="item">• Şehit Pilot M. 39 1881</div>
 <div class="item">• Şehit Pilot M. 41A-B 0001</div>
 <div class="item">• Tirebolu 20 1234</div>
@@ -1791,9 +1760,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">197</span><span class="rest">Kazım özalp</span></h3>
+                <h3>197 Kazım özalp</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1825,9 +1794,9 @@ Halide nusret 13/2 zile basma yürüme engelli</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">198</span><span class="rest">Ayrancı</span></h3>
+                <h3>198 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1846,9 +1815,9 @@ Hoşdere 27 kazan anahtarı yöneticide</div>
             </div>
         </details>
     
-        <details class="card c1">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">199</span><span class="rest">Güvenevler</span></h3>
+                <h3>199 Güvenevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1868,9 +1837,9 @@ Hoşdere 27 kazan anahtarı yöneticide</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">200</span><span class="rest">Ayrancı</span></h3>
+                <h3>200 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1903,9 +1872,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">201</span><span class="rest">Güvenevler</span></h3>
+                <h3>201 Güvenevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1941,9 +1910,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">202</span><span class="rest">Tınaztepe</span></h3>
+                <h3>202 Tınaztepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1976,9 +1945,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">203</span><span class="rest">Tınaztepe</span></h3>
+                <h3>203 Tınaztepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -1996,9 +1965,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">204</span><span class="rest">Barbaros</span></h3>
+                <h3>204 Barbaros</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2032,9 +2001,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">208</span><span class="rest"></span></h3>
+                <h3>208</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2043,9 +2012,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">254</span><span class="rest">Erzurum</span></h3>
+                <h3>254 Erzurum</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2061,9 +2030,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">264</span><span class="rest">Zafertepe</span></h3>
+                <h3>264 Zafertepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2078,9 +2047,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c2">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">271</span><span class="rest">Cebeci</span></h3>
+                <h3>271 Cebeci</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2096,9 +2065,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">300</span><span class="rest">Fakülteler</span></h3>
+                <h3>300 Fakülteler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2110,9 +2079,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">302</span><span class="rest">Çamlıtepe</span></h3>
+                <h3>302 Çamlıtepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2122,9 +2091,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">322</span><span class="rest">Göktürk</span></h3>
+                <h3>322 Göktürk</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2160,9 +2129,9 @@ Kuzgun 9 görevli 506 219 27 08</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">337</span><span class="rest">Güvenevler</span></h3>
+                <h3>337 Güvenevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2205,9 +2174,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">347</span><span class="rest">Fakülteler</span></h3>
+                <h3>347 Fakülteler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2227,9 +2196,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">348</span><span class="rest">Murat</span></h3>
+                <h3>348 Murat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2239,6 +2208,7 @@ Mesnevi 6 görevli 05326405836</div>
 <div class="item">• Gezegen 7 0000</div>
 <div class="item">• Gezegen 11 1169</div>
 <div class="item">• Gezegen 13 0000</div>
+<div class="item">• Samatya 4 4440</div>
 <div class="item">• Samatya 4A 9889</div>
 <div class="item">• Samatya 8 0808</div>
 <div class="item">• Ulubey 4 1993</div>
@@ -2248,9 +2218,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">350</span><span class="rest">Yıldızevler</span></h3>
+                <h3>350 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2262,9 +2232,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">353</span><span class="rest">Kavaklıdere</span></h3>
+                <h3>353 Kavaklıdere</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2284,9 +2254,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">354</span><span class="rest">Kazım, GOP, 100.Yıl</span></h3>
+                <h3>354 Kazım, GOP, 100.Yıl</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2305,6 +2275,7 @@ Mesnevi 6 görevli 05326405836</div>
 <div class="item">• Nenehatun 26 *0000#</div>
 <div class="item">• Nenehatun 53 #1981</div>
 <div class="item">• Reşit galip 13 1234</div>
+<div class="item">• Reşit galip 14 1806</div>
 <div class="item">• Reşit galip 15 1881</div>
 <div class="item">• Reşit galip 21 0621</div>
 <div class="item">• Reşit galip 24 1453</div>
@@ -2316,9 +2287,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">356</span><span class="rest">Yıldızevler</span></h3>
+                <h3>356 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2332,9 +2303,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">357</span><span class="rest">Yıldızevler</span></h3>
+                <h3>357 Yıldızevler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2345,9 +2316,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">370</span><span class="rest">Umut</span></h3>
+                <h3>370 Umut</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2375,9 +2346,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">371</span><span class="rest">Küçükesat</span></h3>
+                <h3>371 Küçükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2390,9 +2361,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">373</span><span class="rest">Güzeltepe</span></h3>
+                <h3>373 Güzeltepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2406,9 +2377,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">374</span><span class="rest">Cebeci</span></h3>
+                <h3>374 Cebeci</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2433,9 +2404,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">376</span><span class="rest">Korkutreis</span></h3>
+                <h3>376 Korkutreis</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2449,9 +2420,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">379</span><span class="rest">Seyranbağları</span></h3>
+                <h3>379 Seyranbağları</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2465,9 +2436,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">382</span><span class="rest">Aziziye</span></h3>
+                <h3>382 Aziziye</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2494,9 +2465,9 @@ Mesnevi 6 görevli 05326405836</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">385</span><span class="rest">Aziziye</span></h3>
+                <h3>385 Aziziye</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2527,9 +2498,9 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">393</span><span class="rest">Çamlıtepe</span></h3>
+                <h3>393 Çamlıtepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2556,21 +2527,22 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">394</span><span class="rest">Cumhuriyet</span></h3>
+                <h3>394 Cumhuriyet</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
                 <div class="item">• Adakale 22 1234</div>
 <div class="item">• İnklap 24 1881</div>
-<div class="note">İnklap 18 kzn 0535 681 20 33</div>
+<div class="note">İnklap 18 kazan 0535 681 20 33
+Mithatpaşa 30 görevli 0 536 431 25 73</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">397</span><span class="rest">Kızılay</span></h3>
+                <h3>397 Kızılay</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2587,9 +2559,9 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c3">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">398</span><span class="rest">Ertuğrulgazi</span></h3>
+                <h3>398 Ertuğrulgazi</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2613,9 +2585,9 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">400</span><span class="rest">Barbaros</span></h3>
+                <h3>400 Barbaros</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2636,9 +2608,9 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">402</span><span class="rest">Kazım Özalp</span></h3>
+                <h3>402 Kazım Özalp</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2661,9 +2633,9 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">403</span><span class="rest">gop</span></h3>
+                <h3>403 gop</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2677,9 +2649,9 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">404</span><span class="rest">gop</span></h3>
+                <h3>404 gop</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2692,14 +2664,15 @@ Kırkpınar 22 kazan giriş kat içerde</div>
 <div class="item">• J.F.Kenedy 119 99-2580</div>
 <div class="item">• J.F.Kenedy 134 1905</div>
 <div class="item">• J.F.Kenedy 136 0621</div>
+<div class="item">• Jfk 126 1966</div>
 <div class="item">• Tahran 34 7070</div>
 
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">410</span><span class="rest">İleri</span></h3>
+                <h3>410 İleri</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2714,9 +2687,9 @@ Kırkpınar 22 kazan giriş kat içerde</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">419</span><span class="rest">Çamlıtepe</span></h3>
+                <h3>419 Çamlıtepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2752,9 +2725,9 @@ Boncuk 5 kazan anahtar posta kutusunda</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">421</span><span class="rest">incesu</span></h3>
+                <h3>421 incesu</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2772,9 +2745,9 @@ Boncuk 5 kazan anahtar posta kutusunda</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">424</span><span class="rest">Kültür</span></h3>
+                <h3>424 Kültür</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2796,9 +2769,9 @@ Boncuk 5 kazan anahtar posta kutusunda</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">425</span><span class="rest">Kültür</span></h3>
+                <h3>425 Kültür</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2815,9 +2788,9 @@ Boncuk 5 kazan anahtar posta kutusunda</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">426</span><span class="rest">Öncebeci</span></h3>
+                <h3>426 Öncebeci</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2840,9 +2813,9 @@ Boncuk 5 kazan anahtar posta kutusunda</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">441</span><span class="rest">Umut</span></h3>
+                <h3>441 Umut</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2865,9 +2838,9 @@ Boncuk 5 kazan anahtar posta kutusunda</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">458</span><span class="rest">Murat</span></h3>
+                <h3>458 Murat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2889,9 +2862,9 @@ Boncuk 5 kazan anahtar posta kutusunda</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">490</span><span class="rest">Meşrutiyet</span></h3>
+                <h3>490 Meşrutiyet</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2909,9 +2882,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c4">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">491</span><span class="rest">Sağlık</span></h3>
+                <h3>491 Sağlık</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2921,9 +2894,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">513</span><span class="rest">Kavaklıdere</span></h3>
+                <h3>513 Kavaklıdere</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2950,9 +2923,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">533</span><span class="rest">Öncebeci</span></h3>
+                <h3>533 Öncebeci</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -2972,20 +2945,21 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">545</span><span class="rest">Tınaztepe</span></h3>
+                <h3>545 Tınaztepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
-                <div class="item">• Başçavuş 10 2580</div>
+                <div class="item">• 0012860189 #0636</div>
+<div class="item">• Başçavuş 10 2580</div>
 <div class="note">Başçavuş 16 kzn anahtar emlakçıda</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">549</span><span class="rest">Fidanlık</span></h3>
+                <h3>549 Fidanlık</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3008,9 +2982,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">550</span><span class="rest">Aziziye</span></h3>
+                <h3>550 Aziziye</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3035,9 +3009,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">588</span><span class="rest">Cebeci</span></h3>
+                <h3>588 Cebeci</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3075,9 +3049,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">598</span><span class="rest">Umut</span></h3>
+                <h3>598 Umut</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3092,9 +3066,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c5">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">599</span><span class="rest">Ayrancı</span></h3>
+                <h3>599 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3118,9 +3092,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">600</span><span class="rest">Ayrancı</span></h3>
+                <h3>600 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3144,9 +3118,9 @@ Meşrutiyet 16 kazan anahtar kat 6 no6da</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">601</span><span class="rest">Meşrutiyet</span></h3>
+                <h3>601 Meşrutiyet</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3164,9 +3138,9 @@ Meşrutiyet 27 yönetim 3.kat kurs</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">602</span><span class="rest">Çankaya</span></h3>
+                <h3>602 Çankaya</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3177,9 +3151,9 @@ Meşrutiyet 27 yönetim 3.kat kurs</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">606</span><span class="rest">Eti</span></h3>
+                <h3>606 Eti</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3194,9 +3168,9 @@ Meşrutiyet 27 yönetim 3.kat kurs</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">607</span><span class="rest">kazım özalp</span></h3>
+                <h3>607 kazım özalp</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3225,9 +3199,9 @@ Meşrutiyet 27 yönetim 3.kat kurs</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">608</span><span class="rest">Büyükesat</span></h3>
+                <h3>608 Büyükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3262,9 +3236,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">609</span><span class="rest">Kazım Özalp</span></h3>
+                <h3>609 Kazım Özalp</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3284,9 +3258,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">615</span><span class="rest">Barbaros</span></h3>
+                <h3>615 Barbaros</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3296,10 +3270,10 @@ Uğur mumcu 63 görevli 0534 087 23 36
 <div class="item">• Büklüm 105 3366</div>
 <div class="item">• Büklüm 109 6161</div>
 <div class="item">• J.F.Kenedy 72 8080</div>
-<div class="item">• J.F.Kenedy 76 1920</div>
 <div class="item">• J.F.Kenedy  80 1950</div>
 <div class="item">• J.F.Kenedy 93 1234</div>
 <div class="item">• Nene 4 1903</div>
+<div class="item">• Nene 6 1234</div>
 <div class="item">• Tahran 23 1962</div>
 <div class="item">• Tahran 25 2525</div>
 <div class="item">• Tahran 27 0625</div>
@@ -3307,9 +3281,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">616</span><span class="rest">Remzi Oğuz</span></h3>
+                <h3>616 Remzi Oğuz</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3334,9 +3308,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">618</span><span class="rest">Ayrancı</span></h3>
+                <h3>618 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3365,9 +3339,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">619</span><span class="rest">Bayraktar</span></h3>
+                <h3>619 Bayraktar</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3378,9 +3352,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">620</span><span class="rest">Aziziye</span></h3>
+                <h3>620 Aziziye</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3401,9 +3375,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">621</span><span class="rest">Gop</span></h3>
+                <h3>621 Gop</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3421,9 +3395,9 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">622</span><span class="rest">Ertuğrulgazi</span></h3>
+                <h3>622 Ertuğrulgazi</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3438,16 +3412,20 @@ Uğur mumcu 63 görevli 0534 087 23 36
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">623</span><span class="rest">Büyükesat</span></h3>
+                <h3>623 Büyükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
                 <div class="item">• Çehre 5 0000</div>
+<div class="item">• Çehre 6 2017</div>
+<div class="item">• Çehre 11 C1881</div>
 <div class="item">• Çiçekdağ 12 #4141</div>
+<div class="item">• Çiçekdağ 14 1414</div>
 <div class="item">• Çiçekdağ 16 1234</div>
 <div class="item">• Çiçekdağ 18 1923</div>
+<div class="item">• Fethiye 6 0606</div>
 <div class="item">• Seyyah 8 1111</div>
 <div class="item">• Turgutlu 2 1453</div>
 <div class="item">• Turgutlu 4 1234</div>
@@ -3462,9 +3440,9 @@ Turgutlu 32 kazan bina içinden alt çıkışta dışarda </div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">626</span><span class="rest">Büyükesat</span></h3>
+                <h3>626 Büyükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3489,9 +3467,9 @@ Turgutlu 32 kazan bina içinden alt çıkışta dışarda </div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">642</span><span class="rest">Arka Topraklık</span></h3>
+                <h3>642 Arka Topraklık</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3507,9 +3485,9 @@ Turgutlu 32 kazan bina içinden alt çıkışta dışarda </div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">643</span><span class="rest">Kavaklıdere</span></h3>
+                <h3>643 Kavaklıdere</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3543,9 +3521,9 @@ Tunalı 1 Bina anahtarı yan dükkanda var</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">648</span><span class="rest">Küçükesat</span></h3>
+                <h3>648 Küçükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3560,9 +3538,9 @@ Tunalı 1 Bina anahtarı yan dükkanda var</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">659</span><span class="rest">Seyranbağları</span></h3>
+                <h3>659 Seyranbağları</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3583,6 +3561,7 @@ Tunalı 1 Bina anahtarı yan dükkanda var</div>
 <div class="item">• Ballıbaba 11 0619</div>
 <div class="item">• Başçavuş 7 1111</div>
 <div class="item">• Başçavuş 15 1071</div>
+<div class="item">• Ethem köslü 5 1905</div>
 <div class="item">• Ethem köslü 14 1923</div>
 <div class="item">• Ethem köslü 16 1985</div>
 <div class="item">• Hacıyolu 41 0641</div>
@@ -3600,9 +3579,9 @@ Bağlar 26 Bahçe kapısı açık</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">661</span><span class="rest">Bayraktar</span></h3>
+                <h3>661 Bayraktar</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3622,9 +3601,9 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">662</span><span class="rest">Bayraktar</span></h3>
+                <h3>662 Bayraktar</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3642,9 +3621,9 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">663</span><span class="rest">Kazım Özalp</span></h3>
+                <h3>663 Kazım Özalp</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3659,13 +3638,14 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">667</span><span class="rest">Bayraktar</span></h3>
+                <h3>667 Bayraktar</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
                 <div class="item">• Bayraklı 32 2580</div>
+<div class="item">• Maçka 23 99-1964</div>
 <div class="item">• Maçka 25 7298</div>
 <div class="item">• Maçka 33 9294</div>
 <div class="item">• Vedat dolakoy 74 1881</div>
@@ -3677,9 +3657,9 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">668</span><span class="rest">İleri</span></h3>
+                <h3>668 İleri</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3687,6 +3667,7 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
 <div class="item">• Kıbrıs 34 2125</div>
 <div class="item">• Kıbrıs 38 0638</div>
 <div class="item">• Kıbrıs 44 1944</div>
+<div class="item">• Kıbrıs 46 1234</div>
 <div class="item">• Samur 3 2580</div>
 <div class="item">• Samur 6 1905</div>
 <div class="item">• Samur 7 5353</div>
@@ -3700,9 +3681,9 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">682</span><span class="rest">Fidanlık</span></h3>
+                <h3>682 Fidanlık</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3711,11 +3692,14 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
 <div class="item">• Ataç1sk 40 2023</div>
 <div class="item">• Ataç 1sk 41 1405</div>
 <div class="item">• Çaldıran 1 2529#</div>
-<div class="item">• Çaldıran 12 0606</div>
+<div class="item">• Çaldıran 10 1791</div>
+<div class="item">• Çaldıran 12 1453</div>
+<div class="item">• Çaldıran 14 1919</div>
 <div class="item">• İçel 15 #1357</div>
 <div class="item">• Sağlık2 52 0675</div>
 <div class="item">• Sağlık2 54-56 6865</div>
 <div class="item">• Sağlık 2sk 73 2946</div>
+<div class="item">• Sakarya 42 1346</div>
 <div class="item">• Ziya gökalp 31 1964</div>
 <div class="item">• Ziya gökalp 38 C1966</div>
 <div class="item">• Ziya gökalp 42 0642</div>
@@ -3723,9 +3707,9 @@ Ulubey 18 görevli 0 536 933 45 86 kzn anahtar no6</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">689</span><span class="rest">Esatoğlu</span></h3>
+                <h3>689 Esatoğlu</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3751,9 +3735,9 @@ Haciyolu 24 kazan görevli 05368296908</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">690</span><span class="rest">Esatoğlu</span></h3>
+                <h3>690 Esatoğlu</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3778,9 +3762,9 @@ Haciyolu 24 kazan görevli 05368296908</div>
             </div>
         </details>
     
-        <details class="card c6">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">695</span><span class="rest">Büyükesat</span></h3>
+                <h3>695 Büyükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3797,9 +3781,9 @@ Haciyolu 24 kazan görevli 05368296908</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">701</span><span class="rest">Güzeltepe</span></h3>
+                <h3>701 Güzeltepe</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3834,9 +3818,9 @@ Haciyolu 24 kazan görevli 05368296908</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">707</span><span class="rest">Çankaya</span></h3>
+                <h3>707 Çankaya</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3857,9 +3841,9 @@ Haciyolu 24 kazan görevli 05368296908</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">708</span><span class="rest">Cinnah</span></h3>
+                <h3>708 Cinnah</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3882,9 +3866,9 @@ Haciyolu 24 kazan görevli 05368296908</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">709</span><span class="rest">Çankaya</span></h3>
+                <h3>709 Çankaya</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3911,9 +3895,9 @@ Haciyolu 24 kazan görevli 05368296908</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">715</span><span class="rest">Büyükesat</span></h3>
+                <h3>715 Büyükesat</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3939,9 +3923,9 @@ M.gandi 57 kapı çipi elektrik panosunda </div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">716</span><span class="rest">Mimar Sinan</span></h3>
+                <h3>716 Mimar Sinan</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -3972,16 +3956,18 @@ M.gandi 57 kapı çipi elektrik panosunda </div>
 <div class="item">• 134sk 7 6161</div>
 <div class="item">• 137sk 3 01011234#</div>
 <div class="item">• 167cd 133 1306</div>
+<div class="item">• Derviş 49 2026</div>
 <div class="item">• Derviş özdemir 47 1234</div>
 <div class="item">• İncesu 152 1881</div>
+<div class="item">• İncesu 160 0000</div>
 <div class="item">• İncesu 174 0658</div>
 
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">720</span><span class="rest">Ayrancı</span></h3>
+                <h3>720 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -4012,9 +3998,9 @@ M.gandi 57 kapı çipi elektrik panosunda </div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">722</span><span class="rest">Fakülteler</span></h3>
+                <h3>722 Fakülteler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -4045,9 +4031,9 @@ Cemal gürsel 66 05448494937</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">724</span><span class="rest">Fakülteler</span></h3>
+                <h3>724 Fakülteler</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -4069,9 +4055,9 @@ Cemal gürsel 69 kazan 05439608211 kazan arkada keskin sk.</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">731</span><span class="rest">Ayrancı</span></h3>
+                <h3>731 Ayrancı</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -4098,9 +4084,9 @@ Cemal gürsel 69 kazan 05439608211 kazan arkada keskin sk.</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">732</span><span class="rest">Mimar Sinan</span></h3>
+                <h3>732 Mimar Sinan</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -4116,14 +4102,14 @@ Cemal gürsel 69 kazan 05439608211 kazan arkada keskin sk.</div>
 <div class="item">• İncesu 120 0000</div>
 <div class="item">• İncesu 124 1414</div>
 <div class="item">• İncesu 126 0000</div>
-<div class="item">• İncesu 132 2525</div>
+<div class="item">• İncesu 132 #0000</div>
 
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">734</span><span class="rest">Remzi</span></h3>
+                <h3>734 Remzi</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
@@ -4148,13 +4134,14 @@ Cemal gürsel 69 kazan 05439608211 kazan arkada keskin sk.</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">739</span><span class="rest">Barbaros</span></h3>
+                <h3>739 Barbaros</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
-                <div class="item">• Abay kunabay 5 0505</div>
+                <div class="item">• Abay 8 3553</div>
+<div class="item">• Abay kunabay 5 0505</div>
 <div class="item">• Abay kunabay 17 1234</div>
 <div class="item">• Abay kunanbay 6 1907</div>
 <div class="item">• Billur 3 1234</div>
@@ -4179,9 +4166,9 @@ Cemal gürsel 69 kazan 05439608211 kazan arkada keskin sk.</div>
             </div>
         </details>
     
-        <details class="card c7">
+        <details class="card">
             <summary class="card-header">
-                <h3><span class="code">790</span><span class="rest">Topraklık</span></h3>
+                <h3>790 Topraklık</h3>
                 <span class="arrow" aria-hidden="true">▼</span>
             </summary>
             <div class="card-content">
